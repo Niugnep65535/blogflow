@@ -1,0 +1,22 @@
+{
+  "name": "site",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "niugnep",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch style.scss:style.css",
+    "tw": "npx @tailwindcss/cli -i ./tailwind-bootloader.css -o ./tailwind.css --watch",
+    "serve": "browser-sync start --server . --files \"*.html, *.css, *.js, snapshots/*.json\"",
+    "dev": "concurrently \"npm run sass\" \"npm run tw\" \"npm run serve\""
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "browser-sync": "^3.0.4",
+    "concurrently": "^10.1.0",
+    "sass": "^2.1.0",
+    "tailwindcss": "^4.3.5"
+  }
+}

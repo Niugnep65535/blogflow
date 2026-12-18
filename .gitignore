@@ -1,0 +1,17 @@
+# 套件目錄（不用上傳，別人 clone 後跑 npm install 就會裝回來）
+node_modules/
+
+# 編譯產物（如果不想把自動產生的 CSS 也放進 git）
+site/tailwind.css
+site/style.css
+
+# Cloudflare Worker 本機暫存與機密環境變數
+.wrangler/
+.dev.vars
+.env
+.env.*
+
+# 系統與編輯器產生的雜檔
+.DS_Store
+Thumbs.db
+*.log

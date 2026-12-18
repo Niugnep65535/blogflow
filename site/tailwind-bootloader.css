@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme {
+  --header-bg: #ebebeb; /* 純白頂部導覽列 */
+  --bg: #f8fafc;        /* 極淺冷灰背景（襯托白色卡片） */
+  --text: #0f172a;      /* 深石板灰文字（比純黑柔和） */
+  --brand: #1687f9;
+}
